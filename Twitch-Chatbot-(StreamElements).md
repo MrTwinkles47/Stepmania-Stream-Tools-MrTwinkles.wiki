@@ -1,9 +1,10 @@
 ## Commands for your Twitch chatbot
 ### Instructions 
+1. Go to your custom bot commands page: https://streamelements.com/dashboard/bot/commands/custom.
 1. Replace [URL] with your webiste URL and replace [KEY] with your security_key.
 2. Create a new command, copy the text below, and paste it into the "response" field.
 3. Set user level, cooldowns, and command aliases.
-4. _Optional_: Disable the built-in song request module in StreamElements
+4. _Optional_: Disable the built-in song request [module](https://streamelements.com/dashboard/bot/commands/default) in StreamElements
 
 ### StreamElements (recommended)
 ```
