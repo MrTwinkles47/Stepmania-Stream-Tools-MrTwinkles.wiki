@@ -8,7 +8,6 @@
 
 ### StreamElements (recommended)
 ```
-
 Command:    !songlist
 Alias:      !sl, !list
 User Level: everyone
