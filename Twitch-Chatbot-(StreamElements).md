@@ -17,12 +17,12 @@ Response:   ${user}->The songlist for requesting songs can be found here: https:
 Command:    !request
 Alias:      !sr
 User Level: everyone
-Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&song=${queryescape ${1:|0}}}
+Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&song=${queryescape ${1:}}}
 
 Command:    !requestid
 Alias:      !rid
 User Level: everyone
-Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&songid=${queryescape ${1:|0}}}
+Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&songid=${queryescape ${1:}}}
 
 Command:    !cancel
 User Level: everyone
