@@ -8,5 +8,5 @@
     4. Put this in the URL after `random=`: `random=Dance+Dance+Revolution%7CDancing+Stage`
     5. Final command (using SE variables):
 ```url
-${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=Dance+Dance+Revolution%7CDancing+Stage&song=${queryescape ${1:}}}
+${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=Dance+Dance+Revolution%7CDancing+Stage&song=${queryescape ${1:|0}}}
 ```
