@@ -10,7 +10,7 @@
 Command:    !songlist
 Alias:      !sl, !list
 User Level: everyone
-Response:   The songlist for requesting songs can be found here: https://[URL]/songlist.php
+Response:   ${user}->The songlist for requesting songs can be found here: https://[URL]/songlist.php
 
 Command:    !request
 Alias:      !sr
