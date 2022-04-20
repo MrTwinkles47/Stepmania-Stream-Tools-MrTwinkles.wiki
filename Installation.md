@@ -1,0 +1,29 @@
+# Installation of SMRequests for use with the hosted service
+## Prerequisites
+* StepMania 5.0.12, 5.1-b2, and 5.1-new
+* Project OutFox Alpha 4.12 or earlier
+* Local profiles set up and enabled
+
+## Installation
+1. Download the most recent [release](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/releases/latest) and extract the contents anywhere on your computer.
+   * Note: You will only need the `/client_scrapers` folder. All other content can be deleted.
+2. Download [PHP 7.4 NTS x86/x64](https://windows.php.net/download#php-7.4) (depending on your system) and copy the extracted contents to `C:/php`.
+
+## Configuration
+### StepMania
+1. If you have a fast hard drive or SSD, enable `Fast Load` in system options or by editing the `Preferences.ini` file.
+2. Delete all cache files in your StepMania `/Cache/Songs/*` directory.
+3. Start StepMania to allow it to rebuild your cache files. Once the game is fully booted, you may close it.
+
+### PHP
+1. Navigate to the folder where you copied the PHP files (`C:/php`) 
+2. If no `php.ini` exists in the `C:/php` directory, rename the `php.ini-production` file to `php.ini`
+    * Enable the cURL extension by removing the semicolon in front of `;extension=curl` -> `extension=curl`
+    * Enable multi-byte string functions by removing semicolon in front of `;extension=mbstring` -> `extension=mbstring`
+
+### SMRequests (client scrapers)
+1. Navigate to the `SMRequests/client scrapers` folder.
+2. Rename the `config.example.php` file to `config.php`.
+3. Complete the config file by adding your StepMania directories, profile information, URL, security key, etc.
+
+## Configuration is complete!
