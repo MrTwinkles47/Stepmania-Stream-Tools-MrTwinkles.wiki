@@ -15,12 +15,12 @@ Response:   ${user}->The songlist for requesting songs can be found here: https:
 Command:    !request
 Alias:      !sr
 User Level: everyone
-Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&song=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&song=${queryescape ${1:|0}}}
 
 Command:    !requestid
 Alias:      !rid
 User Level: everyone
-Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&songid=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&songid=${queryescape ${1:|0}}}
 
 Command:    !cancel
 User Level: everyone
@@ -28,31 +28,31 @@ Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=
 
 Command:    !random
 User Level: everyone
-Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=random&song=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=random&song=${queryescape ${1:|0}}}
 
 Command:    !portal
 User Level: everyone
-Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=portal&song=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=portal&song=${queryescape ${1:|0}}}
 
 Command:    !top
 User Level: everyone
-Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=top&song=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=top&song=${queryescape ${1:|0}}}
 
 Command:    !gitgud
 User Level: everyone
-Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=gitgud&song=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=gitgud&song=${queryescape ${1:|0}}}
 
 Command:    !randomunplayed
 User Level: everyone
-Response:   ${urlfetch https://[URL].smrequests.com/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=unplayed&song=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL].smrequests.com/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=unplayed&song=${queryescape ${1:|0}}}
 
 Command:    !randomroll
 User Level: everyone
-Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=roll&num=3&song=${queryescape ${1:}}}}
+Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=roll&num=3&song=${queryescape ${1:|0}}}}
 
 Command:    !theusual
 User Level: everyone
-Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=theusual&song=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&random=theusual&song=${queryescape ${1:|0}}}
 ```
 #### Moderator/Broadcaster Commands
 Restrict these commands to mods or higher user levels
@@ -95,17 +95,17 @@ You  may need to adjust these commands to fit your specific song packs.
 ```
 Command:    !randomben
 User Level: everyone
-Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&type=ben&random=Ben+Speirs%7CBen+Fears&song=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&type=ben&random=Ben+Speirs%7CBen+Fears&song=${queryescape ${1:|0}}}
 
 Command:    !randomddr
 User Level: everyone
-Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&type=ddr&random=Dance+Dance+Revolution%7CDancing+Stage&song=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&type=ddr&random=Dance+Dance+Revolution%7CDancing+Stage&song=${queryescape ${1:|0}}}
 
 Command:    !randomitg
 User Level: everyone
-Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&type=itg&random=ITG%7CIn+The+Groove&song=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&type=itg&random=ITG%7CIn+The+Groove&song=${queryescape ${1:|0}}}
 
 Command:    !randomfearmix
 User Level: everyone
-Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&type=fearmix&random=FEARMIX&song=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&type=fearmix&random=FEARMIX&song=${queryescape ${1:|0}}}
 ```
