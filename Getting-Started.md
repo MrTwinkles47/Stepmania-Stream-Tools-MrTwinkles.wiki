@@ -6,5 +6,5 @@ There are two paths to getting started with SMRequests: the hosted service or th
 * Follow the client [installation guide](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Installation-(Client)).
 ## 2. Self-hosted
 #### You provide your own web hosting, domain, etc.
-* Follow the server installation guide.
+* Follow the server [installation guide](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Installation-(Sever)).
 * Follow the client [installation guide](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Installation-(Client)).
