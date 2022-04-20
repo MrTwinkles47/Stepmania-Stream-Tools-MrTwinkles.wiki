@@ -4,7 +4,7 @@
 1. Replace [URL] with your webiste URL and replace [KEY] with your security_key.
 2. Create a new command, copy the text below, and paste it into the "response" field.
 3. Set user level, cooldowns, and command aliases.
-4. _Optional_: Disable the built-in song request [module](https://streamelements.com/dashboard/bot/commands/default) in StreamElements
+4. _Optional_: Disable the built-in song request [default commands](https://streamelements.com/dashboard/bot/commands/default).
 
 ### StreamElements (recommended)
 ```
@@ -93,7 +93,7 @@ User Level: moderator
 Response:   ${urlfetch https://[URL]/broadcaster.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&meter=${queryescape ${1}}}
 ```
 #### Special Random Commands
-You  may need to adjust these commands to fit your specific song packs.
+_You  may need to adjust these commands to fit your specific song packs._
 ```
 Command:    !randomben
 User Level: everyone
