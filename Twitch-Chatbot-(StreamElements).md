@@ -1,4 +1,12 @@
-**Commands for your Twitch chatbot**
+You can use an existing chat bot or roll your own custom bot. Whichever bot you choose must be capable of custom commands with variables and GET/urlfetch capability. **SMRequests recommends using StreamElements**.
+
+Command variables that are supported across end-points. Refer to your bot’s documentation to determine how to use variables.
+* Arguments -- bot must support multi-word arguments!
+* Twitch user -- required for request commands
+* Broadcaster -- required for broadcast commands and multiple stream accounts
+* Game/Category -- Useful if your bot does not have game specific commands (SE)
+* Twitch tier -- Useful for limiting requests to certain user levels (subscriber, moderator, etc.)
+
 ### Instructions 
 1. Go to your custom bot commands page: https://streamelements.com/dashboard/bot/commands/custom.
 1. Replace [URL] with your webiste URL and replace [KEY] with your security_key.
