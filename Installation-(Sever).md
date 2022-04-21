@@ -14,7 +14,7 @@
 3. Also, enable PHP `file_uploads` and set the maximum size limit to >=5MB. 
 ### MariaDB and phpMyAdmin
 1. Create a database and user credentials.
-2. Import the `/sql/mysql_schema.sql` schema file to your new database.
+2. Import the `/sql/mysql_schema.sql` schema file to your newly created database.
 ### SMRequests
 1. Navigate to the `/request_list` folder.
 2. Rename the `config.example.php` file to `config.php`.
