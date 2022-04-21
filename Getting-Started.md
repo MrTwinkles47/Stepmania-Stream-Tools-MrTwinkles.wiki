@@ -1,5 +1,12 @@
 # Getting Started
 There are two paths to getting started with SMRequests: the hosted service or the self-hosted option.
+
+Either way, there are four pieces to this puzzle:
+1. Local PHP scripts to scrape your StepMania songs and profile stats
+2. Twitch chatbot to intercept chat commands and send arguments to the hosted PHP site
+3. PHP site to host the song list, and processes chat commands and scraper data
+4. Browser source endpoints for OBS or other streaming software to display requests and other stats
+
 ## 1. Hosted Service
 **Web hosting is provided by [SMRequests.com](https://smrequests.com)**
 * Join the [Discord](https://smrequests.com/discord) to get started.
