@@ -1,4 +1,4 @@
-## Make your own !random[whatever] commands
+**Make your own !random[whatever] commands**
 * The random commands function by RegEx matching in pack name and chart credit fields.
 * Put your URL-encoded expression in the command after `random=`.
 * EXAMPLE: Let's say you wanted to make a command that picks a random official DDR/DS song:
