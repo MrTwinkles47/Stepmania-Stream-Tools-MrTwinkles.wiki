@@ -18,4 +18,4 @@
 2. Rename the `config.example.php` file to `config.php`.
 3. Complete the config file by adding your db information, security key, etc.
 
-## Configuration is complete!
+**Configuration is complete!**
