@@ -26,4 +26,4 @@
 2. Rename the `config.example.php` file to `config.php`.
 3. Complete the config file by adding your StepMania directories, profile information, URL, security key, etc.
 
-## Configuration is complete!
+**Configuration is complete!**
