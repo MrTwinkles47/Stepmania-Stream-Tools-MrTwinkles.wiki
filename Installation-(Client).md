@@ -1,4 +1,4 @@
-# Installation of SMRequests for use with the hosted service
+**Installation of SMRequests for use with the hosted service**
 ## Prerequisites
 * StepMania 5.0.12, 5.1-b2, and 5.1-new
 * Project OutFox Alpha 4.12 or earlier
