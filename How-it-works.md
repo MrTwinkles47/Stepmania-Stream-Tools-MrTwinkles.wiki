@@ -8,7 +8,7 @@ This software allows incoming calls to request songs from the Twitch chatbot. Wh
 
 Request restrictions are put in place by the use of cool-downs. For example, users are limited to a certain number of requests based on the current length of the request board. Users are also prevented from requesting songs that have been requested within the past hour. A global cool-down is applied when the board has too many open requests. A user can be whitelisted to lift all request restrictions.
 
-### Chat Command Examples:
+#### Chat Command Examples:
 
 ---
 
@@ -66,14 +66,14 @@ Request restrictions are put in place by the use of cool-downs. For example, use
 
 **chatbot:** Canceled ddrdave's request for SP-TRIP MACHINE\~JUNGLE MIX\~
 
-## 3. SongList
+### 3. SongList
 This is just a php web page that pulls the whole list of songs from the song scraper's DB and displays them with IDs. A search box and sort-able columns are provided for users to filter results.
 
-### Example:
+#### Example:
 
 **ddrdave**: !songlist
 
 **chatbot**: The song list can be found here: https://www.mywebsite.com/twitch/songlist.php
 
-## 4. Requests List Board
+### 4. Requests List Board
 This is the web view of the current requests list. This is shown in OBS as a web source. It checks for new requests, completions, and cancellations every 5 seconds. It adds new song requests to the top of the list, removes canceled requests from the list, and applies a specific CSS class to completed songs (dim them and applies a green checkmark). It plays a sound effect when a song is requested, and a different sound when a song is canceled. It uses Jquery and CSS to do fancy animations for each. This page hits a specific php script that returns the new song requests (etc). More details in the readme for the request list widget.
