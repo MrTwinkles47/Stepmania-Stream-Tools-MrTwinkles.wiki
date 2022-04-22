@@ -119,3 +119,4 @@ Command:    !randomfearmix
 User Level: everyone
 Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&type=fearmix&random=FEARMIX&song=${queryescape ${1:|0}}}
 ```
+Refer to [this guide](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Make-your-own-!random%5Bwhatever%5D-commands) to create your own!
