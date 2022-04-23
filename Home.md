@@ -1,3 +1,3 @@
-# Welcome to the SMRequests wiki!
+## Welcome to the SMRequests wiki!
 
-### Pick a topic from the sidebar ----->
+**Pick a topic from the sidebar ----->**
