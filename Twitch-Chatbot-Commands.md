@@ -7,14 +7,13 @@ Command variables that are supported across end-points. Refer to your bot’s do
 * Game/Category -- Useful if your bot does not have game specific commands (SE)
 * Twitch tier -- Useful for limiting requests to certain user levels (subscriber, moderator, etc.)
 
-### Instructions 
+### StreamElements (recommended)
+
 1. Go to your custom bot commands page: https://streamelements.com/dashboard/bot/commands/custom.
-1. Replace [URL] with your webiste URL and replace [KEY] with your security_key.
+1. Replace [URL] with your website URL and replace [KEY] with your security key.
 2. Create a new command, copy the text below, and paste it into the "response" field.
 3. Set user level, cooldowns, and command aliases.
 4. _Optional_: Disable the built-in song request [default commands](https://streamelements.com/dashboard/bot/commands/default).
-
-### StreamElements (recommended)
 <details>
   <summary>Expand for example commands</summary>
 
@@ -125,6 +124,11 @@ Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadca
 </details>
 
 ### NightBot (alternative)
+1. Go to your custom bot commands page: https://nightbot.tv/commands/custom.
+1. Replace [URL] with your website URL and replace [KEY] with your security key.
+2. Create a new command, copy the text below, and paste it into the "message" field.
+3. Set user level, cooldowns, and command aliases.
+4. _Optional_: Disable the built-in song request [default commands](https://nightbot.tv/commands/default).
 <details>
   <summary>Expand for example commands</summary>
 
