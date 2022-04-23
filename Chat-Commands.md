@@ -33,7 +33,7 @@
 *_Requires use of the real-time Stats.xml scraping_
 
 ### Chat Command Modifiers
-When using a request command, the steps-type and/or difficulty can be specified by using #stepstype and #difficulty.
+When using a request command, the steps-type and/or difficulty can be specified by using `#stepstype` and `#difficulty`.
 
 Examples: 
 * `!request algorithm  #singles #expert`
