@@ -9,9 +9,10 @@
 * stats.php -- end point for pulling session/requestor stats
 
 ## Show_requests.php Usage
-To show the request board/widget on stream, add a new broswer source for `[URL]/show_requests.php?security_key=[KEY]`
-   * If you are using multiple broadcasters, append `&broadcaster=[BROADCASTER]`
-   * To display a custom number of requests, append `&length=[#]`
+To show the request board/widget on stream
+   * Within OBS, create a new browser source for `https://[URL]/show_requests.php?security_key=[KEY]`
+   * If you are using multiple broadcasters, append `&broadcaster=[TwitchName]`
+   * To display a custom number of requests (not 10), append `&length=[#]`
    * For "offline/admin mode", append `&admin` to the end of the URL to add buttons for manually marking songs as completed, skipped, or banned.
 
 ## Stats.php Usage
