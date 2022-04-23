@@ -1,1 +1,1 @@
-Welcome to the Stepmania-Stream-Tools-MrTwinkles wiki!
+Welcome to the SMRequests wiki!
