@@ -30,7 +30,7 @@
     * `!stepstype [singles/doubles/off]` : Set a steps-type limit (singles/doubles) for requests
     * `!meter [#/off]` : Set a max difficulty meter for requests
 
-*Requires use of the real-time Stats.xml scraping
+*_Requires use of the real-time Stats.xml scraping_
 
 ### Chat Command Modifiers
 When using a request command, the steps-type and/or difficulty can be specified by using #stepstype and #difficulty.
