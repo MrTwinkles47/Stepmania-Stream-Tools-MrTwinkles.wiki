@@ -18,6 +18,7 @@
 ### PHP
 1. Navigate to the folder where you copied the PHP files (`C:/php`) 
 2. If no `php.ini` exists in the `C:/php` directory, rename the `php.ini-production` file to `php.ini`
+3. Open `php.ini` in your favorite text editor and enable the following extensions:
     * Enable the cURL extension by removing the semicolon in front of `;extension=curl` -> `extension=curl`
     * Enable multi-byte string functions by removing semicolon in front of `;extension=mbstring` -> `extension=mbstring`
 
