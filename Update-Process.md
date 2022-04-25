@@ -4,7 +4,7 @@
     * Note: You will only need the `/client_scrapers` folder. All other content can be deleted.
 2. Open your old `config.php` file and the new `config.example.php` in your favorite text editor.
 3. Copy and paste your configuration values from your `config.php` file to the new `config.example.php`.
-    * Note: config variable names may have changed or new variables may be available. See the new `config.example.php` file for information.
+    * Note: **NEVER** use your old `config.php` file with a new version. Config variable names may have changed or new variables may be available. Only use the new `config.example.php` file.
 4. Delete your old `config.php` file.
 5. Rename the `config.example.php` file to `config.php`.
 
