@@ -1,8 +1,8 @@
 **Installation of SMRequests for use with the hosted service**
 ## Prerequisites
-* StepMania 5.0.12, 5.1-b2, and 5.1-new
-* Project OutFox Alpha 4.12 or earlier
-* Local profiles set up and enabled
+* StepMania [5.0.12](https://github.com/stepmania/stepmania/releases/tag/v5.0.12), [5.1-b2](https://github.com/stepmania/stepmania/releases/tag/v5.1.0-b2), and [5.1-new](https://github.com/stepmania/stepmania/wiki/Compiling-StepMania)
+* Project OutFox [Alpha 4.12](https://projectoutfox.com/releases/5.3.0-alpha-4.12.0) or earlier
+* At least one local or USB profile set up and enabled
 
 ## Installation
 1. Download the most recent [release](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/releases/latest) and extract the contents anywhere on your computer.
