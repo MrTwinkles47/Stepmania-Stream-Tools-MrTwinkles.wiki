@@ -1,0 +1,1 @@
+Join the SMRequests [Discord](https://sigmatubes.com/discord)!
