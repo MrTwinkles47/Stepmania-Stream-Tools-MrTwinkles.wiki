@@ -120,6 +120,10 @@ Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadca
 Command:    !randomfearmix
 User Level: everyone
 Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&type=fearmix&random=FEARMIX&song=${queryescape ${1:|0}}}
+
+Command:    !randomcafecursed
+User Level: everyone
+Response:  ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&tier=${user.level}&game=${game}&type=cafe&random=Cafe+Cursed&song=${queryescape ${1:|0}}}
 ```
 </details>
 
@@ -235,6 +239,10 @@ Response:   $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadca
 Command:    !randomfearmix
 User Level: everyone
 Response:   $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&userid=$(userid)&tier=$(userlevel)&game=$(twitch $(channel) "{{game}}")&type=fearmix&random=FEARMIX&song=$(querystring))
+
+Command:    !randomcafecursed
+User Level: everyone
+Response:  $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&userid=$(userid)&tier=$(userlevel)&game=$(twitch $(channel) "{{game}}")&type=cafe&random=Cafe+Cursed&song=$(queryescape))
 ```
 </details>
 
