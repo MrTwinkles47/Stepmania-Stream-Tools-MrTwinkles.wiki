@@ -30,7 +30,8 @@ SMRequests can operate in two modes:
 1. Run `scrape stats.bat` to upload your profile's high scores and songs played records to the DB. Once the script says "Done.", you may close it.
 
 # Usage
+* When you stream StepMania:
+    * Run `scrape stats.bat`. This script is responsible for automagically completing/marking-off requests on the request board.
 * When you add or remove songs/packs from StepMania:
-    * Run the `scrape songs.bat` again to update the online song list  
+    * Run `scrape songs.bat` again to update the song list
     * Run `upload banners.bat` to upload new pack/group banners
-* Run `scrape stats.bat` every time you stream. This script is also responsible for completing/marking-off requests on the request board.
