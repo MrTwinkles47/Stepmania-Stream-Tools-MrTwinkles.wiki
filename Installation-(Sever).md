@@ -2,7 +2,7 @@
 ## Prerequisites
 * Nginx/Apache or some kind of web hosting
 * PHP 7.4.x
-* MariaDB 10.3.2 or later
+* MariaDB 10.3.2 or later (MySQL is currently not supported)
 * phpMyAdmin or similar DB management software
 
 ## Installation
@@ -10,7 +10,7 @@
 ## Configuration
 ### PHP
 1. Depending on your web hosting setup, the specific steps to configure PHP will vary.
-2. Using your control panel, confirm the PHP extensions `mbstring` and `mysqli` are enabled.
+2. Using your control panel or by editing the `php.ini` directly, confirm the PHP extensions `mbstring` and `mysqli` are enabled.
 3. Also, enable PHP `file_uploads` and set the maximum size limit to >=5MB. 
 ### MariaDB and phpMyAdmin
 1. Create a database and user credentials.
