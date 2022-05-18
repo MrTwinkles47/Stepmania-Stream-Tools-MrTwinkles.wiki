@@ -4,7 +4,7 @@
 * EXAMPLE: Let's say you wanted to make a command that picks a random official DDR/DS song:
     1. Your pack names all have `Dance Dance Revolution` or `Dancing Stage` in them.
     2. URL-encode your names: `Dance+Dance+Revolution`,`Dancing+Stage`.
-    3. Add the regex 'OR' character ('|', URL-encoded to '%7C'): `Dance+Dance+Revolution%7CDancing+Stage`
+    3. Add the regex 'OR' character (`|`, URL-encoded to `%7C`): `Dance+Dance+Revolution%7CDancing+Stage`
     4. Put this in the URL after `random=`: `random=Dance+Dance+Revolution%7CDancing+Stage`
     5. Final command (using SE variables):
 ```url
