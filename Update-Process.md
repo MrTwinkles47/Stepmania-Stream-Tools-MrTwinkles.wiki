@@ -7,6 +7,7 @@
     * Note: **NEVER** use your old `config.php` file with a new version. Config variable names may have changed or new variables may be available. See the new `config.example.php` file for information.
 4. Delete your old `config.php` file.
 5. Rename the `config.example.php` file to `config.php`.
+6. Run `scrape songs.bat` to update your song list. 
 
 ### Self-hosted
 1. Do all the steps above for the client-side.
