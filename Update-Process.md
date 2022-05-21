@@ -11,7 +11,7 @@
 ### Self-hosted
 1. Do all the steps above for the client-side.
 2. Download the most recent [release](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/releases/latest).
-3. Request List
+3. Web Hosting
     1. Extract the contents of the `/request_list` folder to your web root directory, overwriting your existing files. 
     2. Open your old `config.php` file and the new `config.example.php` in your favorite text editor.
     3. Copy and paste your configuration values from your `config.php` file to the new `config.example.php`.
