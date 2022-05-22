@@ -75,11 +75,11 @@ Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=
 
 Command:    !banuser
 User Level: moderator
-Response:   ${urlfetch https://[URL]/requestor.php?security_key=[KEY]&broadcaster=${channel}&game=${game}&banuser=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/requestor.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&game=${game}&banuser=${queryescape ${1:}}}
 
 Command:    !whitelist
 User Level: moderator
-Response:   ${urlfetch https://[URL]/requestor.php?security_key=[KEY]&broadcaster=${channel}&game=${game}&whitelist=${queryescape ${1:}}}
+Response:   ${urlfetch https://[URL]/requestor.php?security_key=[KEY]&broadcaster=${channel}&user=${user}&game=${game}&whitelist=${queryescape ${1:}}}
 
 Command:    !bansong
 User Level: moderator
@@ -194,11 +194,11 @@ Response:   $(urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=
 
 Command:    !banuser
 User Level: moderator
-Response:   $(urlfetch https://[URL]/requestor.php?security_key=[KEY]&broadcaster=$(channel)&game=$(twitch $(channel) "{{game}}")&banuser=$(querystring))
+Response:   $(urlfetch https://[URL]/requestor.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&game=$(twitch $(channel) "{{game}}")&banuser=$(querystring))
 
 Command:    !whitelist
 User Level: moderator
-Response:   $(urlfetch https://[URL]/requestor.php?security_key=[KEY]&broadcaster=$(channel)&game=$(twitch $(channel) "{{game}}")&whitelist=$(querystring))
+Response:   $(urlfetch https://[URL]/requestor.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&game=$(twitch $(channel) "{{game}}")&whitelist=$(querystring))
 
 Command:    !bansong
 User Level: moderator
