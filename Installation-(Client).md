@@ -13,7 +13,7 @@
 
 ## Configuration
 ### StepMania
-1. If you have a fast hard drive or SSD, enable `Fast Load` in system options or by editing the `Preferences.ini` file.
+1. If you have a fast hard drive or SSD, disable `Fast Load` in system options or by editing the `Preferences.ini` file.
 2. Delete all cache files in your StepMania `/Cache/Songs/*` directory.
 3. Start StepMania to allow it to rebuild your cache files. Once the game is fully booted, you may close it.
 
