@@ -279,4 +279,4 @@ Response:  $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcas
 ```
 </details>
 
-Refer to [this guide](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Make-your-own-!random%5Bwhatever%5D-commands) to create your own!
+Refer to [this guide](../Make-your-own-!random%5Bwhatever%5D-commands) to create your own!
