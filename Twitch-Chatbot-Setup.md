@@ -124,6 +124,22 @@ Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadca
 Command:    !randomcafecursed
 User Level: everyone
 Response:  ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${sender}&tier=${user.level}&game=${game}&type=cafe&random=Cafe+Cursed&song=${queryescape ${1:|0}}}
+
+Command:    !randomhellkite
+User Level: everyone
+Response:  ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${sender}&tier=${user.level}&game=${game}&type=hkc&random=HellkiteChaos&song=${queryescape ${1:|0}}}
+
+Command:    !randombgs
+User Level: everyone
+Response:  ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${sender}&tier=${user.level}&game=${game}&type=bgs&random=iambgs%7CBGS+Mania&song=${queryescape ${1:|0}}}
+
+Command:    !randommiku
+User Level: everyone
+Response:  ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${sender}&tier=${user.level}&game=${game}&type=miku&random=miku%7Cvocaloid&song=${queryescape ${1:|0}}}
+
+Command:    !randomweeb
+User Level: everyone
+Response:  ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${sender}&tier=${user.level}&game=${game}&type=weeb&random=weeb%7Canime%7Cotaku%7Cjapan%7Cvocaloid&song=${queryescape ${1:|0}}}
 ```
 </details>
 
@@ -243,6 +259,23 @@ Response:   $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadca
 Command:    !randomcafecursed
 User Level: everyone
 Response:  $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&userid=$(userid)&tier=$(userlevel)&game=$(twitch $(channel) "{{game}}")&type=cafe&random=Cafe+Cursed&song=$(queryescape))
+
+Command:    !randomhellkite
+User Level: everyone
+Response:  $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&userid=$(userid)&tier=$(userlevel)&game=$(twitch $(channel) "{{game}}")&type=hkc&random=HellkiteChaos&song=$(queryescape))
+
+Command:    !randombgs
+User Level: everyone
+Response:  $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&userid=$(userid)&tier=$(userlevel)&game=$(twitch $(channel) "{{game}}")&type=bgs&random=iambgs%7CBGS+Mania&song=$(queryescape))
+
+Command:    !randommiku
+User Level: everyone
+Response:  $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&userid=$(userid)&tier=$(userlevel)&game=$(twitch $(channel) "{{game}}")&type=miku&random=miku%7Cvocaloid&song=$(queryescape))
+
+Command:    !randomweeb
+User Level: everyone
+Response:  $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&userid=$(userid)&tier=$(userlevel)&game=$(twitch $(channel) "{{game}}")&type=weeb&random=weeb%7Canime%7Cotaku%7Cjapan%7Cvocaloid&song=$(queryescape))
+
 ```
 </details>
 
