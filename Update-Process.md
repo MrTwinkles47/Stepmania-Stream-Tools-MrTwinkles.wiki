@@ -8,6 +8,7 @@
 4. Delete your old `config.php` file.
 5. Rename the `config.example.php` file to `config.php`.
 6. Run `scrape songs.bat` to update your song list. 
+7. In your streaming software (OBS, etc.), click "Refresh cache of current page" for all SMRequests browser source elements.
 
 ### Self-hosted
 1. Do all the steps above for the client-side.
