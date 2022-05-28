@@ -157,7 +157,7 @@ Response:  ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcas
 Command:    !songlist
 Alias:      !sl, !list
 User Level: everyone
-Response:   ${user}->The songlist for requesting songs can be found here: https://[URL]/songlist.php
+Response:   $(twitch $(user) "{{displayName}}") => The songlist for requesting songs can be found here: https://[URL]/songlist.php
 
 Command:    !request
 Alias:      !sr
