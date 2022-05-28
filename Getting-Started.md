@@ -15,6 +15,7 @@ Either way, there are four pieces to this puzzle:
 * Add the custom commands to your [chat bot](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Twitch-Chatbot-Setup).
 * Add the on-screen elements to OBS/Xsplit, etc. as [browser sources](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Streaming-Software-Setup).
 * Follow the first-run usage [instructions](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Scripts-Usage#usage-first-run).
+* Once everything is set up, follow the [usage instructions](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Scripts-Usage#usage).
 ## 2. Self-hosted
 **You provide your own web hosting, domain, etc.**
 * Follow the server [installation guide](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Installation-(Sever)).
@@ -22,3 +23,5 @@ Either way, there are four pieces to this puzzle:
 * Add the custom commands to your [chat bot](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Twitch-Chatbot-Setup).
 * Add the on-screen elements to OBS/Xsplit, etc. as [browser sources](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Streaming-Software-Setup).
 * Follow the first-run usage [instructions](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Scripts-Usage#usage-first-run).
+* Once everything is set up, follow the [usage instructions](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/wiki/Scripts-Usage#usage).
+
