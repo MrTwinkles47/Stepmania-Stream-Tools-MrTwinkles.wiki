@@ -18,7 +18,10 @@
         * `!randomddr` : Picks a random official DDR song
         * `!randomitg` : Picks a random official ITG song
         * `!randomben` : Picks a random song charted by Ben Speirs
+        * `!randomhellkite` : Picks a random song charted by HellKiteChaos
+        * `!randombgs` : Picks a random song charted by iamBGS
         * `!randomfearmix` : Picks a random song from the FEARMIX packs
+        * `!randomcafecursed` : Picks a random song from the Cafe Cursed packs
 * Moderator/Broadcaster Commands
     * `!skip [#]` : Skip the nth request (skips last request if no number is specified)
     * `!complete [#]` : Complete the nth request (completes last request if no number is specified) [For use as a fallback, if a request is not auto-completing.]
