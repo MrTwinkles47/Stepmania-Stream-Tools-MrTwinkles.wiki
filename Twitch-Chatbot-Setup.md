@@ -56,7 +56,7 @@ Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadca
 
 Command:    !randomunplayed
 User Level: everyone
-Response:   ${urlfetch https://[URL].smrequests.com/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${sender}&tier=${user.level}&game=${game}&random=unplayed&song=${queryescape ${1:|0}}}
+Response:   ${urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=${channel}&user=${sender}&tier=${user.level}&game=${game}&random=unplayed&song=${queryescape ${1:|0}}}
 
 Command:    !randomroll
 User Level: everyone
@@ -191,7 +191,7 @@ Response:   $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadca
 
 Command:    !randomunplayed
 User Level: everyone
-Response:   $(urlfetch https://[URL].smrequests.com/rand_request.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&userid=$(userid)&tier=$(userlevel)&game=$(twitch $(channel) "{{game}}")&random=unplayed&song=$(querystring))
+Response:   $(urlfetch https://[URL]/rand_request.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&userid=$(userid)&tier=$(userlevel)&game=$(twitch $(channel) "{{game}}")&random=unplayed&song=$(querystring))
 
 Command:    !randomroll
 User Level: everyone
