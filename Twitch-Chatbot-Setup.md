@@ -73,6 +73,10 @@ Command:    !skip
 User Level: moderator
 Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=${channel}&user=${sender}&tier=${user.level}&game=${game}&skip=${queryescape ${1|1}}}
 
+Command:    !complete
+User Level: moderator
+Response:   ${urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=${channel}&user=${sender}&tier=${user.level}&game=${game}&complete=${queryescape ${1|1}}}
+
 Command:    !banuser
 User Level: moderator
 Response:   ${urlfetch https://[URL]/requestor.php?security_key=[KEY]&broadcaster=${channel}&user=${sender}&game=${game}&banuser=${queryescape ${1:}}}
@@ -207,6 +211,10 @@ Restrict these commands to mods or higher user levels
 Command:    !skip
 User Level: moderator
 Response:   $(urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&userid=$(userid)&tier=$(userlevel)&game=$(twitch $(channel) "{{game}}")&skip=$(querystring))
+
+Command:    !complete
+User Level: moderator
+Response:   $(urlfetch https://[URL]/request.php?security_key=[KEY]&broadcaster=$(channel)&user=$(twitch $(user) "{{displayName}}")&userid=$(userid)&tier=$(userlevel)&game=$(twitch $(channel) "{{game}}")&complete=$(querystring))
 
 Command:    !banuser
 User Level: moderator
