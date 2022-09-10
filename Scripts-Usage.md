@@ -29,7 +29,7 @@ SMRequests can operate in two modes:
 1. Run `upload banners.bat` to upload your pack/group banners to the server to later be used as song background images on the request board.
 1. Run `scrape stats.bat` to upload your profile's high scores and songs played records to the DB. Once the script says "Done.", you may close it.
 
-# Usage
+# Usage (while streaming)
 * When you stream StepMania:
     * Run `scrape stats.bat`. This script is responsible for automagically completing/marking-off requests on the request board.
 * When you add or remove songs/packs from StepMania:
