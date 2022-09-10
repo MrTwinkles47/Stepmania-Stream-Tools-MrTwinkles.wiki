@@ -1,7 +1,8 @@
 **Installation of SMRequests for use with the hosted service**
 ## Prerequisites
 * StepMania [5.0.12](https://github.com/stepmania/stepmania/releases/tag/v5.0.12), [5.1-b2](https://github.com/stepmania/stepmania/releases/tag/v5.1.0-b2), and [5.1-new](https://github.com/stepmania/stepmania/wiki/Compiling-StepMania)
-* Project OutFox up to [Alpha 4.12](https://projectoutfox.com/releases/5.3.0-alpha-4.12.0)
+* Project OutFox up to [Alpha 4.12](https://projectoutfox.com/releases/5.3.0-alpha-4.12.0). (Later versions may work too, but are untested. If you are already using a later version, no need to downgrade.)
+* ITGmania [0.5.1](https://github.com/itgmania/itgmania/releases/tag/v0.5.1)
 * At least one local or USB profile set up and enabled
 
 ## Installation
