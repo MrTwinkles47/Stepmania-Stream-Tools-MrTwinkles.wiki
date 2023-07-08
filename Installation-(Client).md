@@ -2,13 +2,13 @@
 ## Prerequisites
 * StepMania [5.0.12](https://github.com/stepmania/stepmania/releases/tag/v5.0.12), [5.1-b2](https://github.com/stepmania/stepmania/releases/tag/v5.1.0-b2), and [5.1-new](https://github.com/stepmania/stepmania/wiki/Compiling-StepMania)
 * Project OutFox up to [Alpha 4.12](https://projectoutfox.com/releases/5.3.0-alpha-4.12.0). (Later versions may work too, but are untested. If you are already using a later version, no need to downgrade.)
-* ITGmania [0.6.1](https://github.com/itgmania/itgmania/releases/tag/v0.6.1)
+* ITGmania [0.6.1](https://github.com/itgmania/itgmania/releases/tag/v0.6.1)(or newer)
 * At least one local or USB profile set up and enabled
 
 ## Installation
 1. Download the most recent [release](https://github.com/MrTwinkles47/Stepmania-Stream-Tools-MrTwinkles/releases/latest) and extract the contents anywhere on your computer.
    * Note: You will only need the `/client_scrapers` folder. All other content can be deleted.
-2. Download [PHP 7.4.xx NTS x86/x64](https://windows.php.net/download#php-7.4) (depending on your system).
+2. Download [PHP 7.4.33 NTS x86/x64](https://windows.php.net/downloads/releases/php-7.4.33-nts-Win32-vc15-x64.zip) (Final Release Link).
 3. Extract the contents of the PHP program files to a location on your computer, typically `C:/php`.
     * If you wish to use a different location than `C:/php`, you will need to modify the appropriate lines in the `/client_scrapers/*.bat` files.
 
